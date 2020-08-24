@@ -1,1 +1,25 @@
-incoming
+# The Lobby
+Our lobby was built by our builders. It's theme changes according to the season (winter/summer) and to some rare events but the general shape and structure always remains the same. It can be divided to a main island and multiple smaller islands. Naturally the lobby also includes some features and cosmetics. Legends say there are also some easter eggs hidden in the depths of our lobby.
+
+### Main Island
+The main island contains the spawn, Smuggling Sam and also lots of structures to explore and have fun. On the surface you will see some houses and trees but there is a whole tunnel system to explore, too. Smuggling Sam is located right next to the spawn in front of a house.
+
+### Outer Islands
+Connected by bridges, there are many smaller islands located around the main island. Each outer island contains one game mode and is decorated accordingly. There also is one island featuring the latest server team. 
+
+## Features
+### Smuggling Sam:
+Smuggling Sam is just a friendly emerald smuggler that made his appearance in our lobby. He is a great way of earning our ingame currency [[Emeralds]]. Sam will share parts of his wealth by granting everyone a small reward once a day. You can pick up your Daily Reward by clicking on Smuggling Sam and then clicking on the mine cart that has a chest inside. Smuggling Sam will increase your bounty if you claim your reward consecutively. If you forget to claim your daily reward one day, the counter will reset to standard and you have to start from the day one.
+In addition, you can also like our server on NameMC.com and vote daily to get 150 [[Emeralds]]. Sam also randomly throws emeralds around. You can physically collect them in the lobby. Sam usually throws one emerald at the time but if you are lucky you might catch up to a stack of emerald blocks.
+
+The interface you open by clicking on Smuggling Sam also features other useful things. 
+
+You can display following statistics by hovering over the nether star. 
+* The length of your current Daily Streak.
+* The longest streak you achieved in the past. 
+* The total of Daily Rewards you have claimed.
+* The amount of times you have voted in total.
+
+_incoming_
+* The amount of times you picked up emeralds from Smuggling Sam.
+
