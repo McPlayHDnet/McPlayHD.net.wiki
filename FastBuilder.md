@@ -1,1 +1,1 @@
-Just bridge
+Just bridge... You will get [[Emeralds]]
