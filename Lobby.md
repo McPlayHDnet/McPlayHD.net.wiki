@@ -21,7 +21,7 @@ You can display following statistics by hovering over the nether star.
 * The amount of times you have voted in total.
 * The amount of times you picked up emeralds from Smuggling Sam.
 
-Another feature is the "Treasure Map". It is a wildcard that allows you to enter Sam’s Treasure Cave. You will randomly find them by playing minigames on our server. Smuggling Sam will allow you to collect as many [[Emeralds]] as you can for 45 seconds. You can grab the [[Emeralds]] by breaking chests with your diamond axe. Wooden chests contain between ?? and ?? and the rare ender chests ?? up to ??? [[Emeralds]].
+Another feature is the "Treasure Map". It is a wildcard that allows you to enter Sam’s Treasure Cave. You will randomly find them by playing minigames on our server. Smuggling Sam will allow you to collect as many [[Emeralds]] as you can for 45 seconds. You can grab the [[Emeralds]] by breaking chests with your diamond axe. Wooden chests contain between 3 and 5 [[Emeralds]] and if you are lucky the rare ender chests even hold the chances for much more.
 
 Smuggling Sam will also notify you if you have not claimed your Daily Reward yet. He will only notify you in the lobby.
 
