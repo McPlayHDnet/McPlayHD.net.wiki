@@ -1,5 +1,5 @@
 # The Lobby
-Our lobby was built by our builders. It's theme changes according to the season (winter/summer) and to some rare events but the general shape and structure always remains the same. It can be divided to a main island and multiple smaller islands. Naturally the lobby also includes some features and cosmetics. Legends say there are also some easter eggs hidden in the depths of our lobby.
+Our lobby was built by our builders. Its theme changes according to the season (winter/summer) and to some rare events but the general shape and structure always remains the same. It can be divided to a main island and multiple smaller islands. Naturally the lobby also includes some features and cosmetics. Legends say there are also some easter eggs hidden in the depths of our lobby.
 
 ### Main Island
 The main island contains the spawn, Smuggling Sam and also lots of structures to explore and have fun. On the surface you will see some houses and trees but there is a whole tunnel system to explore, too. Smuggling Sam is located right next to the spawn in front of a house.
@@ -19,7 +19,12 @@ You can display following statistics by hovering over the nether star.
 * The longest streak you achieved in the past. 
 * The total of Daily Rewards you have claimed.
 * The amount of times you have voted in total.
-
-_incoming_
 * The amount of times you picked up emeralds from Smuggling Sam.
+
+Another feature is the "Treasure Map". It is a wildcard that allows you to enter Sam’s Treasure Cave. You will randomly find them by playing minigames on our server. Smuggling Sam will allow you to collect as many [[Emeralds]] as you can for 45 seconds. You can grab the [[Emeralds]] by breaking chests with your diamond axe. Wooden chests contain between ?? and ?? and the rare ender chests ?? up to ??? [[Emeralds]].
+
+Smuggling Sam will also notify you if you have not claimed your Daily Reward yet. He will only notify you in the lobby.
+
+## Cosmetics 
+
 
