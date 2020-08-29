@@ -25,6 +25,9 @@ Another feature is the "Treasure Map". It is a wildcard that allows you to enter
 
 Smuggling Sam will also notify you if you have not claimed your Daily Reward yet. He will only notify you in the lobby.
 
+### The Time
+The ingame time in the [[lobby]] will always match the one of your time zone. During day time you will not lack any sun shine and at night you can go stargazing in the [[lobby]]. The only exception is the island of [[Slender]] where you will always find yourself in spooky darkness. 
+
 ## Cosmetics 
 
 incoming
