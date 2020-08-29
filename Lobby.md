@@ -5,7 +5,7 @@ Our lobby was built by our builders. Its theme changes according to the season (
 The main island contains the spawn, Smuggling Sam and also lots of structures to explore and have fun. On the surface you will see some houses and trees but there is a whole tunnel system to explore, too. Smuggling Sam is located right next to the spawn in front of a house.
 
 ### Outer Islands
-Connected by bridges, there are many smaller islands located around the main island. Each outer island contains one game mode and is decorated accordingly. Our featured minigames are: [[FastBuilder]], [[Bedwars]], [[Moorhuhn]], [[Slender]], [[Quakecraft], [[Minesweeper]], [[CakeDefense]] and [[Snowbattle]]. There also is one island featuring the latest server team. 
+Connected by bridges, there are many smaller islands located around the main island. Each outer island contains one game mode and is decorated accordingly. Our featured minigames are: [[FastBuilder]], [[Bedwars]], [[Moorhuhn]], [[Slender]], [[Quakecraft]], [[Minesweeper]], [[CakeDefense]] and [[Snowbattle]]. There also is one island featuring the latest server team. 
 
 ## Features
 ### Smuggling Sam:
