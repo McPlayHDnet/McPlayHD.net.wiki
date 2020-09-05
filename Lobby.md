@@ -52,11 +52,19 @@ If you select this gadget you get teleported to the BedWars island. You will be 
 With the stick you can hit other players. After you hit a player you can no longer hit him until the cooldown resets so no one can prevent you from playing bedwars.
 If another VIP has also selected this gadget, you can fight like in real BedWars without any cooldowns. If you get punched into the void you respawn on the island.
 
-### QuakeCraft (VIP):
+### QuakeCraft (VIP exclusive):
 When selecting this feature, you will be teleported to QuakeCraft Island and find yourself with your custom QuakeCraft railgun in your hands. It has a 1,200-second cooldown.
 You can eliminate other players in the lobby by shooting them with your railgun (right-click).
 After the cooldown of your railgun has expired, you can shoot the same player again.
 
+### Slender (VIP exclusive):
+_work in progress_
 
+### CakeDefense (VIP exclusive):
+_work in progress_
 
+### Minesweeper (Premium exclusive):
+_work in progress_
+
+### Speed-Boots (VIP exclusive):
 _work in progress_
