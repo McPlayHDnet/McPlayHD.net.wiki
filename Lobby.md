@@ -36,5 +36,27 @@ _work in progress_
 
 
 ## Cosmetics 
+Our lobby cosmetics are special perks made for our players who support the network by buying an ingame rank. You can find the lobby cosmetics by looking into the chest in the middle of your hotbar.
+With a total of 7 lobby features there is something for everyone.
+
+### PokeBall:
+_work in progress_
+
+### FastBuilder (VIP exclusive):
+The FastBuilder cosmetic allowes you to build on any island. It only works on the edge of each island. After placing five blocks your first one will be removed to keep the lobby clean.
+You can build to maximum buildable height in Minecraft and to the world border.
+If you fall into the void, you will respawn on the FastBuilder island.
+
+### BedWars (VIP exclusive):
+If you select this gadget you get teleported to the BedWars island. You will be granted a knockback stick as long as you are on the island.
+With the stick you can hit other players. After you hit a player you can no longer hit him until the cooldown resets so no one can prevent you from playing bedwars.
+If another VIP has also selected this gadget, you can fight like in real BedWars without any cooldowns. If you get punched into the void you respawn on the island.
+
+### QuakeCraft (VIP):
+When selecting this feature, you will be teleported to QuakeCraft Island and find yourself with your custom QuakeCraft railgun in your hands. It has a 1,200-second cooldown.
+You can eliminate other players in the lobby by shooting them with your railgun (right-click).
+After the cooldown of your railgun has expired, you can shoot the same player again.
+
+
 
 _work in progress_
